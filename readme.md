@@ -8,7 +8,7 @@
 [![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white)](https://www.microsoft.com/en-us/microsoft-365/powerpoint)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
-[📊 View Report](./Healthcare-Appointment-Report.ppt) • [📈 Explore Data](./Healthcare-Appointment-Analytics.xlsx) • [📧 Contact Me](mailto:musedikutemitope@gmail.com)
+[📊 View Report](https://github.com/josh6335/Healthcare-Appointment-Analytics/raw/main/Healthcare-Appointment-Report.ppt) • [📈 Explore Data](https://github.com/josh6335/Healthcare-Appointment-Analytics/raw/main/Healthcare-Appointment-Analytics.xlsx) • [📧 Contact Me](mailto:musedikutemitope@gmail.com)
 
 </div>
 
@@ -317,7 +317,7 @@ Feel free to **fork** this repo, **open an issue**, or **submit a pull request**
 
 **Made with ❤️ and 📊 by Joshua Musediku**
 
-[![GitHub followers](https://img.shields.io/github/followers/yourusername?style=social)](https://github.com/yourusername)
+[![GitHub followers](https://img.shields.io/github/followers/josh6335?style=social)](https://github.com/josh6335)
 [![LinkedIn](https://img.shields.io/badge/Follow-LinkedIn-blue?style=social&logo=linkedin)](https://www.linkedin.com/in/joshua-musediku-510945302)
 
 ---
